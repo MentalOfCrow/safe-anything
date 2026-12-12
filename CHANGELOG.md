@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Secrets: `secret.gitlab-token` now also reports GitLab runner authentication tokens (`glrt-`), the
+  token a runner registered with the GitLab 16 flow keeps in its `config.toml`. A short value like
+  `glrt-short` stays quiet (#413 by @MentalOfCrow).
 - Config: `config.docker-secret-env` now also reports `ENV` and `ARG` names with `PASSWD`, or with
   `PASS` or `PWD` as the last part, like `DB_PASS`, `MYSQL_ROOT_PASSWD` and `ADMIN_PWD`.
   `PASSENGER_APP_ENV` and a reference like `ENV DB_PASS=$DB_PASS` stay quiet (#430 by @hemanthexe).
