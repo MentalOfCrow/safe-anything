@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Secrets: `secret.discord-webhook` now also reports webhook URLs from the PTB and Canary clients
+  (`ptb.discord.com`, `canary.discord.com`) and the versioned API path (`/api/v10/webhooks/`). The
+  id and token are masked the same way, and a short look-alike stays quiet (#414 by @MentalOfCrow).
 - Config: `config.docker-secret-env` now also reports `ENV` and `ARG` names with `PASSWD`, or with
   `PASS` or `PWD` as the last part, like `DB_PASS`, `MYSQL_ROOT_PASSWD` and `ADMIN_PWD`.
   `PASSENGER_APP_ENV` and a reference like `ENV DB_PASS=$DB_PASS` stay quiet (#430 by @hemanthexe).
